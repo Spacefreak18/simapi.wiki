@@ -1,4 +1,4 @@
-## Welcome to the simapi wiki!
+## Welcome to the simapi wiki! [simapi](https://spacefreak18.github.io/simapi)
 
 Simapi is an api, and an associated daemon for mapping telemetry data from simulator software into various applications.
 
