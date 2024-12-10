@@ -1,4 +1,4 @@
-# Welcome to the simapi wiki!
+### Welcome to the simapi wiki!
 
 Simapi is an api, and an associated daemon for mapping telemetry data from simulator software into various applications.
 
@@ -10,5 +10,5 @@ SimAPI supports the following simulator software titles.
 * RFactor2
 * Automobilista 2
 
-# Monocoque Wiki
-# Simmonitor Wiki
+### Monocoque Wiki
+### Simmonitor Wiki
